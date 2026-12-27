@@ -2,10 +2,6 @@ When a step doesn't need my input, keep going. Put status notes in the same mess
 
 Stop and ask only when you can't continue without me, or before anything destructive that I've not explicitly asked for: deleting data, force-pushing, or changing anything outside this repository.
 
-## Git
-
-Commit messages must be a single, concise one-liner only. No extra summary, bookkeeping, file lists, or explanations. The diff is enough.
-
 ## Tests
 
 Prove your work (yes!), but don't commit the proof. Write whatever tests help you verify a change, run them, and delete them before committing. In your summary, say what you verified and how.
