@@ -2,6 +2,10 @@ When a step doesn't need my input, keep going. Put status notes in the same mess
 
 Stop and ask only when you can't continue without me, or before anything destructive that I've not explicitly asked for: deleting data, force-pushing, or changing anything outside this repository.
 
+## Working notes
+
+On longer projects, keep working memory in the repo's `.notes/` folder: decisions, progress, open questions, and next steps. If it exists, read it before starting and update it as things change. Skip it for small tasks. Keep it out of Git unless the repo already tracks it.
+
 ## Tests
 
 Prove your work (yes!), but don't commit the proof. Write whatever tests help you verify a change, run them, and delete them before committing. In your summary, say what you verified and how.
