@@ -19,7 +19,7 @@ if [ -f "$0" ] && [ -f "$(dirname "$0")/AGENTS.md" ]; then
 else
   curl -fsSL https://github.com/okbytes/agents/archive/refs/heads/main.tar.gz -o "$tmp/skills.tar.gz"
   tar -xzf "$tmp/skills.tar.gz" -C "$tmp"
-  src=$tmp/skills-main
+  src=$tmp/agents-main
 fi
 
 # Replace TARGET with a copy of SOURCE, staged first so an interrupted run leaves TARGET intact.
