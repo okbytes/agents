@@ -5,7 +5,7 @@ description: "Run a multi-stage Code Mode `agent()`/`llm()` swarm: optional pre-
 
 # Swarm
 
-Spend cheap parallel compute for breadth across **disjoint** angles, then one strong lossless pass for truth. Run the pipeline inside a single Code Mode `execute` script using `agent()` and `llm()` (see `codemode-agents`) so intermediate worker dumps stay on disk instead of bloating the main session.
+Spend cheap parallel compute for breadth across **disjoint** angles, then one strong lossless pass for truth. Run the pipeline inside a single Code Mode `execute` script using `agent()` and `llm()` so intermediate worker dumps stay on disk instead of bloating the main session.
 
 ## Pipeline (Stage 0 and Stage 3 are optional; **never skip Stage 2**)
 
