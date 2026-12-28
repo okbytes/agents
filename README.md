@@ -4,7 +4,7 @@ Cold storage for my agent skills, plus a default `AGENTS.md` to start new machin
 
 - `AGENTS.md`: baseline instructions for every agent
 - `<name>/SKILL.md`: one skill per folder, along with any files it uses
-- `opencode/`: versions that only work in OpenCode. Right now that's `swarm`, which needs Code Mode. Install it instead of the root `swarm`, not alongside it.
+- `opencode/`: versions that only work in OpenCode. Right now that's `swarm`, which needs Code Mode with `experimental.codemode_agents` set to `true` in `opencode.json`. Install it instead of the root `swarm`, not alongside it.
 
 Eight of these come from Kit Langton's [skills.kitlangton.com](https://skills.kitlangton.com), adapted to work with any agent: `api-design`, `catch-up`, `decisions`, `effect`, `first-principles`, `pr-brief`, `simplify`, and `swarm`.
 
